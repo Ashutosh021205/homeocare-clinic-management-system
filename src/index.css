@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@theme {
+  /* Override font family */
+  --font-sans: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+
+  /* Organic Clinical Emerald & Botanical Mint: fresh, appealing, and catchy */
+  --color-teal-50: #f0fdfa;   /* Crisp seafoam mint */
+  --color-teal-100: #ccfbf1;  /* Translucent fresh spring water */
+  --color-teal-200: #99f6e4;  /* Luminous sage sprout */
+  --color-teal-300: #2dd4bf;  /* Luminous vibrant turquoise */
+  --color-teal-400: #14b8a6;  /* Glowing botanical teal */
+  --color-teal-500: #0d9488;  /* Catchy premium health-center teal */
+  --color-teal-600: #0f766e;  /* Royal therapeutic deep forest */
+  --color-teal-700: #115e59;  /* Warm pine needle */
+  --color-teal-800: #134e4a;  /* Botanical moss density */
+  --color-teal-900: #0f3d3a;  /* Deep herbal infusion */
+  --color-teal-950: #082120;  /* Luxurious evergreen black */
+
+  /* High-end Clinical Ice & Botanical Spruce range: fresh, crisp, appealing, and clinical */
+  --color-slate-50: #f4faf9;  /* Beautiful crisp icy mint-white paper */
+  --color-slate-100: #e5f2f0; /* Soft ice-teal clean background */
+  --color-slate-150: #d0e6e2; /* Clear, elegant border separators */
+  --color-slate-200: #b9dad5; /* Border and subtle hover outlines */
+  --color-slate-255: #a1cbc5; /* Balanced mid-accents */
+  --color-slate-300: #88bbb4; /* Muted texts / placeholder indicators */
+  --color-slate-400: #629690; /* Soft secondary headers */
+  --color-slate-500: #47726d; /* Main supportive body copy */
+  --color-slate-600: #2a4e4a; /* Authoritative titles & display text */
+
+  /* Deluxe Midnight Spruce dark-mode scale: replaces murky dirty-brown with high-end dark teal-slate */
+  --color-slate-700: #1d3330; /* Polished dark surfaces (cards, side nodes) */
+  --color-slate-750: #142624; /* Distinct divider anchors */
+  --color-slate-800: #0d1b1a; /* Elegant core container backgrounds */
+  --color-slate-850: #081413; /* Primary container frames */
+  --color-slate-900: #040d0c; /* Gorgeous deepest spruce-midnight backdrop (replaces black coffee) */
+  --color-slate-950: #020706; /* Ultimate space borders */
+}
+
+body {
+  background-color: var(--color-slate-50);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Custom scrollbars for a clean look */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-slate-200);
+  border-radius: 9999px;
+}
+.dark ::-webkit-scrollbar-thumb {
+  background: var(--color-slate-700);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-slate-400);
+}

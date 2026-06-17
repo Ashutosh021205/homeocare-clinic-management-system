@@ -1,0 +1,19 @@
+# ====================================================================
+# HOMEO_CARE CLINIC MANAGEMENT SYSTEM - DOCKER COMPOSE CONFIGURATION
+# ====================================================================
+
+version: '3.8'
+
+services:
+  homeocare-app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: homeocare_clinic_app
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production
+      - PORT=3000
+      - GEMINI_API_KEY=${GEMINI_API_KEY}
+    restart: always
